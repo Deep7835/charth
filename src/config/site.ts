@@ -13,6 +13,8 @@ export const siteConfig = {
   /** Content revision date shown as “Last updated” and used for dateModified. */
   contentUpdated: "2026-09-27",
   legalUpdated: "2026-09-27",
+  /** <lastmod> in the sitemaps: the date page HTML last changed. Bump it when pages change, not on every deploy. */
+  sitemapLastmod: "2026-10-19",
 };
 
 export function absoluteUrl(path = "") {
